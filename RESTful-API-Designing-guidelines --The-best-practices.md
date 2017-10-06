@@ -5,7 +5,10 @@ The following are the most important terms related to REST APIs
 
 2. API endpoint
 Let’s write few APIs for Companies which has some Employees, to understand more.
-/getAllEmployees is an API which will respond with the list of employees. Few more APIs around a Company will look like as follows:
+```
+/getAllEmployees is an API which will respond with the list of employees. 
+```
+Few more APIs around a Company will look like as follows:
 /addNewEmployee
 /updateEmployee
 /deleteEmployee
@@ -33,7 +36,7 @@ GET /companies/3/employees should get the list of all employees from company 3
 GET /companies/3/employees/45 should get the details of employee 45, which belongs to company 3
 DELETE /companies/3/employees/45 should delete employee 45, which belongs to company 3
 POST /companies should create a new company and return the details of the new company created
-Isn’t the APIs are now more precise and consistent? 😎
+Isn’t the APIs are now more precise and consistent? 
 Conclusion: The paths should contain the plural form of resources and the HTTP method should define the kind of action to be performed on the resource.
 
 3. HTTP methods (verbs)
