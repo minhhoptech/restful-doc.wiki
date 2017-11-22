@@ -29,4 +29,8 @@ It is used to update entities. When you send it the request body should contain 
 `PUT /api/v3/companies/:id`
 
 ### DELETE
-## HTTP status codes
+Request that a resource be removed
+
+`DELETE /api/v3/companies/:id`
+
+If the removal is successful it returns `204 (No Content)` without the response body
