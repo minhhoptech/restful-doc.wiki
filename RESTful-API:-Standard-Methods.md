@@ -7,6 +7,7 @@ Use HTTP methods to map CRUD (create, retrieve, update, delete) operations to HT
 All resources in REST are entities. They can be independent like:
 
 `GET /api/v3/companies`
+
 `GET /api/v3/companies/:id`
 
 There are also dependent entities, that rely on their parent models:
