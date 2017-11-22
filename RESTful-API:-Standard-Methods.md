@@ -45,3 +45,110 @@ Following table illustrates how a certain operation would intuitively map to an 
 | `DELETE` | `delete`     |  Used to remove an object |
 
 ***
+
+```java
+/*
+ * Copyright (c) 2017 by OPERR. Do not distribute without written approval. All rights reserved.
+ */
+package com.operr.base.api;
+
+import com.operr.common.db.entity.base.Base;
+import com.operr.common.db.entity.company.Company;
+import lombok.extern.slf4j.Slf4j;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+import javax.validation.Valid;
+import java.util.List;
+
+import static org.springframework.web.bind.annotation.RequestMethod.*;
+
+/**
+ * @version 0.1
+ * @since 10/6/17
+ */
+@RestController
+@RequestMapping(value = "/api/v3/companies")
+@Slf4j
+public class CompanyController {
+
+    /**
+     * Get companies based on search/sort/paging
+     *
+     * @param pageable current Pageable
+     * @return Object of {@link ResponseEntity<Page<Company>>}
+     */
+    @RequestMapping(method = GET)
+    public ResponseEntity<?> list(Pageable pageable)
+            throws Exception {
+        // todo: implement
+        return new ResponseEntity<Page<Company>>(HttpStatus.OK);
+    }
+
+    /**
+     * To receive a company
+     *
+     * @param id company id
+     * @return Company Object. {@link Company}
+     */
+    @RequestMapping(path = "/{id}", method = GET)
+    public ResponseEntity<?> show(@PathVariable long id) throws Exception {
+        // todo: receive a company base on given id
+        return new ResponseEntity<Company>(HttpStatus.OK);
+    }
+
+    /**
+     * To create new company
+     *
+     * @param company An resolved {@link Company}
+     *                object from request body
+     * @return Company Object. {@link Company}
+     */
+    @RequestMapping(method = POST)
+    @ResponseBody
+    public ResponseEntity<?> save(@Valid @RequestBody Company company) throws Exception {
+        // todo: implement
+        return new ResponseEntity<Company>(company, HttpStatus.CREATED);
+    }
+
+
+    /**
+     * To update a company
+     *
+     * @param id company id
+     * @return Company Object. {@link Company}
+     */
+    @RequestMapping(path = "/{id}", method = PUT)
+    @ResponseBody
+    public ResponseEntity<Company> update(@PathVariable long id, @Valid @RequestBody Company company) throws Exception {
+        // todo: implement (update company)
+        return new ResponseEntity<Company>(company, HttpStatus.OK);
+    }
+
+    /**
+     * To delete a company
+     *
+     * @param id company id
+     */
+    @RequestMapping(path = "/{id}", method = DELETE)
+    public ResponseEntity<?> delete(@PathVariable long id) throws Exception {
+        // todo: remove company
+        return new ResponseEntity<>(HttpStatus.NO_CONTENT);
+    }
+
+    /**
+     * To receive a company
+     *
+     * @param id company id
+     * @return Company Object. {@link Company}
+     */
+    @RequestMapping(path = "/{id}/bases", method = GET)
+    public ResponseEntity<?> getBases(@PathVariable long id) throws Exception {
+        // todo: here is example of dependent entities
+        return new ResponseEntity<List<Base>>(HttpStatus.OK);
+    }
+}
+
+```
