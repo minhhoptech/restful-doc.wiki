@@ -33,3 +33,11 @@ Request that a resource be removed
 `DELETE /api/v3/companies/:id`
 
 If the removal is successful it returns `204 (No Content)` without the response body
+***
+Following table illustrates how a certain operation would intuitively map to an operation and a HTTP verb.
+
+
+
+
+
+***
