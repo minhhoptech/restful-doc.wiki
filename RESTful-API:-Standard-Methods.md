@@ -48,9 +48,6 @@ Following table illustrates how a certain operation would intuitively map to an 
 Example: ```CompanyController.java```
 
 ```java
-/*
- * Copyright (c) 2017 by OPERR. Do not distribute without written approval. All rights reserved.
- */
 package com.operr.base.api;
 
 import com.operr.common.db.entity.base.Base;
