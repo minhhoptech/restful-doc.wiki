@@ -21,13 +21,12 @@ Request that the resource at the URI do something with the provided entity. Ofte
 
 `POST /api/v3/companies`
 
-When creating a new entity you set parameters in the request body, example:
-
 The POST request is not idempotent, which means that if you send the same data in the repeat request, it will create an entity duplicate but with a different identifier.
 
-
 ### PUT
+It is used to update entities. When you send it the request body should contain updated entity data it refers to.
 
+`PUT /api/v3/companies/:id`
 
 ### DELETE
 ## HTTP status codes
