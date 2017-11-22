@@ -37,7 +37,7 @@ If the removal is successful it returns `204 (No Content)` without the response 
 Following table illustrates how a certain operation would intuitively map to an operation and a HTTP verb.
 
 | HTTP Verb        | Method           | Description  |
-| ------------- |:-------------:| -----:|
+| ------------- |:-------------:|:-----|
 | `GET`    | `list` | Used to retrieve list of resources with pagination |
 | `GET`      | `show`      |   Used to retrieve specific resource |
 | `POST` | `save`     |  Used to create a new instance of an object |
