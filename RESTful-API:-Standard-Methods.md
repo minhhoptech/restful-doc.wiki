@@ -34,20 +34,23 @@ Request that a resource be removed
 
 If the removal is successful it returns `204 (No Content)` without the response body
 ***
-Following table illustrates how a certain operation would intuitively map to an operation and a HTTP verb.
+Following table illustrates how a certain operation would intuitively map to HTTP status code and a HTTP verb.
 
-| HTTP Verb        | Method           | Description  |
-| ------------- |:-------------:|:-----|
-| `GET`    | `list` | Used to retrieve list of resources with pagination |
-| `GET`      | `show`      |   Used to retrieve specific resource |
-| `POST` | `save`     |  Used to create a new instance of an object |
-| `PUT` | `update`     |  Used to update an object |
-| `DELETE` | `delete`     |  Used to remove an object |
+| HTTP Verb        | Method           | HTTP status code| Description  |
+| ------------- |:-------------:|:-----|:-----|
+| `GET`    | `list` | `200 OK` | Used to retrieve list of resources with pagination |
+| `GET`      | `show`      | `200 OK` |   Used to retrieve specific resource |
+| `POST` | `save`     | `201 CREATED` | Used to create a new instance of an object |
+| `PUT` | `update`     | `200 OK`  | Used to update an object |
+| `DELETE` | `delete`     |  `204 No Content` | Used to remove an object |
 
 ***
 Example: ```CompanyController.java```
 
 ```java
+/*
+ * Copyright (c) 2017 by OPERR. Do not distribute without written approval. All rights reserved.
+ */
 package com.operr.base.api;
 
 import com.operr.common.db.entity.base.Base;
@@ -137,7 +140,7 @@ public class CompanyController {
     }
 
     /**
-     * To receive a company
+     * To receive bases for specific company
      *
      * @param id company id
      * @return Company Object. {@link Company}
