@@ -39,3 +39,29 @@ public class OAuth2FeignAutoConfiguration {
     }
 }
 ```
+
+## ACTIVATING FEIGN CLIENTS
+With Feign added on the classpath, only 1 annotation is needed to make everything work with default configuration properties.
+```
+@EnableFeignClients
+```
+Right now, Feign Client were activated for all micro servivces
+
+## CREATING A REST CLIENT
+Creating a Rest Client is really easy, and most of the time, all we need to do is create an interface and add some annotations. Our environment will create the implementation at runtime, **find the endpoint from our Eureka registry and delegate it to the proper services through the Ribbon load balancer.**
+
+```java
+/**
+ * @version 0.1
+ * @since 12/22/17
+ */
+@FeignClient(name = "operr-v3-driver")
+public interface DriverService {
+    @RequestMapping(path = "/api/v3/vehicle/{id}", method = RequestMethod.GET)
+    ResponseEntity<Response> readDriver(@PathVariable("id") long id);
+}
+```
+
+```operr-v3-driver```: micro service name, since our micro service is a Eureka Client, Ribbon will look for an entry in the registry, and translate it to the proper hostname or ip and port.
+
+
