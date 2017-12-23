@@ -63,5 +63,27 @@ public interface DriverService {
 ```
 
 ```operr-v3-driver```: micro service name, since our micro service is a Eureka Client, Ribbon will look for an entry in the registry, and translate it to the proper hostname or ip and port.
+![](https://user-images.githubusercontent.com/1841367/34316651-8822458a-e7cd-11e7-8448-4fdfbe91937a.png)
 
+Next we autowire the DriverService in controller.
+```java
+@RestController
+@RequestMapping(value = "/api/v3/hibase")
+public class HiBaseController {
+    private static final Logger log = Logger.getLogger(HiBaseController.class.getName());
+    @Autowired
+    DriverService driverService;
 
+    @RequestMapping("/info")
+    public String info(){
+        log.log(Level.INFO, "calling trace operr-v3-base ");
+        log.info(driverService.readDriver(1).getBody().getData().toString());
+        return "i'm operr-v3-base";
+
+    }
+}
+```
+
+**That’s all!**
+
+![](https://user-images.githubusercontent.com/1841367/34316650-87ee6d78-e7cd-11e7-95aa-f28244455a22.png)
