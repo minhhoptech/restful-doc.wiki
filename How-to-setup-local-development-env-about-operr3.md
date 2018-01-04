@@ -15,7 +15,9 @@ Optional: checkout other services
 
 service: base,core,driver,message,customer, ...
 
+
 2. Configuring IntelliJ IDEA:
+
 Follow this ticket https://github.com/CACSPC/operr-v3-core/issues/397 to setup projects with IntelliJ IDEA
 ![](https://user-images.githubusercontent.com/1841367/34555845-7c494b12-f166-11e7-908e-607d6091d132.png)
 
