@@ -22,9 +22,9 @@ Follow this ticket https://github.com/CACSPC/operr-v3-core/issues/397 to setup p
 ![](https://user-images.githubusercontent.com/1841367/34555845-7c494b12-f166-11e7-908e-607d6091d132.png)
 
 ## 3. Application configuration
-By default, JHipster uses the “development” profile, so you don’t have to configure anything.
+By default, operr-v3-* uses the “dev” profile, so you don’t have to configure anything.
 
-If you want more information on the available profiles, please go the section titled “Profiles”.
+If you want to change the config, please go the section titled ["How to change the config?"](#how-to-change-the-config).
 
 
 ## 4. Sequence to start application
@@ -157,3 +157,5 @@ operr-v3-base thuangiang$ mvn spring-boot:run
 
 2018-01-04 16:17:24.359  INFO [operr-v3-base,,,] 78486 --- [           main] com.operr.OperrBaseApplication           : Started OperrBaseApplication in 56.631 seconds (JVM running for 65.639)
 ```
+
+### 5. How to change the config?
