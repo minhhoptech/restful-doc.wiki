@@ -128,8 +128,26 @@ operr-v3-gateway thuangiang$ mvn spring-boot:run
 ```
 
 **Test the application**
+
 Gateway will start with port 8080, access http://localhost:8080/swagger-ui.html to check the result.
 
 ![](https://user-images.githubusercontent.com/1841367/34556737-2f90de94-f16a-11e7-85f7-73b95911678c.png)
 
 ### (Optional) 3.6 Start base service (operr-v3-base)
+```
+operr-v3-base thuangiang$ mvn spring-boot:run
+[INFO] Scanning for projects...
+16:16:27.615 [main] INFO com.operr.OperrBaseApplication - Start base application ...
+2018-01-04 16:16:29.403 DEBUG [operr-v3-base,,,] 78486 --- [kground-preinit] org.jboss.logging                        : Logging Provider: org.jboss.logging.Slf4jLoggerProvider found via system property
+
+   ____                         ____   ___             _                    
+  / __ \                       |___ \ / _ \           | |                   
+ | |  | |_ __   ___ _ __ _ __    __) | | | |  ______  | |__   __ _ ___  ___ 
+ | |  | | '_ \ / _ \ '__| '__|  |__ <| | | | |______| | '_ \ / _` / __|/ _ \
+ | |__| | |_) |  __/ |  | |     ___) | |_| |          | |_) | (_| \__ \  __/
+  \____/| .__/ \___|_|  |_|    |____(_)___/           |_.__/ \__,_|___/\___|
+        | |                                                                 
+        |_|                                                                 
+
+2018-01-04 16:17:24.359  INFO [operr-v3-base,,,] 78486 --- [           main] com.operr.OperrBaseApplication           : Started OperrBaseApplication in 56.631 seconds (JVM running for 65.639)
+```
