@@ -80,5 +80,24 @@ operr-v3-config thuangiang$ mvn spring-boot:run
 
 ### 3.4 Auth: Using SSO to validate the authentication of the logged in user
 
+```
+operr-v3-auth thuangiang$ mvn spring-boot:run
+16:09:44.448 [main] INFO com.operr.OperrAuthApplication - Start auth application ...
+2018-01-04 16:09:45.750 DEBUG 77125 --- [kground-preinit] org.jboss.logging                        : Logging Provider: org.jboss.logging.Slf4jLoggerProvider found via system property
+
+   ____                         ____   ___                         _   _
+  / __ \                       |___ \ / _ \                       | | | |
+ | |  | |_ __   ___ _ __ _ __    __) | | | |  ______    __ _ _   _| |_| |__
+ | |  | | '_ \ / _ \ '__| '__|  |__ <| | | | |______|  / _` | | | | __| '_ \
+ | |__| | |_) |  __/ |  | |     ___) | |_| |          | (_| | |_| | |_| | | |
+  \____/| .__/ \___|_|  |_|    |____(_)___/            \__,_|\__,_|\__|_| |_|
+        | |
+        |_|
+
+2018-01-04 16:09:49.629  INFO 77125 --- [           main] com.operr.OperrAuthApplication           : The following profiles are active: dev
+2018-01-04 16:09:53.321 DEBUG 77125 --- [           main] o.s.s.a.i.a.MethodSecurityInterceptor    : Validated configuration attributes
+2018-01-04 16:09:54.353  INFO 77125 --- [           main] com.operr.OperrAuthApplication           : Started OperrAuthApplication in 9.807 seconds (JVM running for 13.196)
+
+```
 ### 3.5 Gateway: API gateway that proxies all the micro-services
 
