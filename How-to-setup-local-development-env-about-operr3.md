@@ -100,4 +100,29 @@ operr-v3-auth thuangiang$ mvn spring-boot:run
 
 ```
 ### 3.5 Gateway: API gateway that proxies all the micro-services
+```
+operr-v3-gateway thuangiang$ mvn spring-boot:run
+[INFO] Scanning for projects...
+16:11:12.366 [restartedMain] INFO com.operr.OperrGatewayApplication - Start gateway application ...
+2018-01-04 16:11:13.407 DEBUG 77485 --- [kground-preinit] org.jboss.logging                        : Logging Provider: org.jboss.logging.Slf4jLoggerProvider found via system property
 
+   ____                         ____   ___                         _                           
+  / __ \                       |___ \ / _ \                       | |                          
+ | |  | |_ __   ___ _ __ _ __    __) | | | |  ______    __ _  __ _| |_ _____      ____ _ _   _ 
+ | |  | | '_ \ / _ \ '__| '__|  |__ <| | | | |______|  / _` |/ _` | __/ _ \ \ /\ / / _` | | | |
+ | |__| | |_) |  __/ |  | |     ___) | |_| |          | (_| | (_| | ||  __/\ V  V / (_| | |_| |
+  \____/| .__/ \___|_|  |_|    |____(_)___/            \__, |\__,_|\__\___| \_/\_/ \__,_|\__, |
+        | |                                             __/ |                             __/ |
+        |_|                                            |___/                             |___/ 
+
+2018-01-04 16:11:18.761  INFO 77485 --- [  restartedMain] com.operr.OperrGatewayApplication        : The following profiles are active: dev,swagger
+2018-01-04 16:11:27.142  INFO 77485 --- [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_OPERR-V3-GATEWAY/192.168.1.55:operr-v3-gateway:8080 - registration status: 204
+2018-01-04 16:11:27.390  INFO 77485 --- [  restartedMain] com.operr.OperrGatewayApplication        : Started OperrGatewayApplication in 15.008 seconds (JVM running for 15.682)
+2018-01-04 16:11:27.392  INFO 77485 --- [  restartedMain] com.operr.OperrGatewayApplication        : 
+----------------------------------------------------------
+	Application 'operr-v3-gateway' is running! Access URLs:
+	Local: 		http://localhost:8080
+	External: 	http://192.168.1.55:8080
+	Profile(s): 	[dev, swagger]
+----------------------------------------------------------
+```
