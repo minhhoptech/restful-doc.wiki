@@ -16,10 +16,16 @@ Optional: checkout other services
 service: base,core,driver,message,customer, ...
 
 2. Configuring IntelliJ IDEA:
+Follow this ticket https://github.com/CACSPC/operr-v3-core/issues/397 to setup projects with IntelliJ IDEA
+![](https://user-images.githubusercontent.com/1841367/34555792-3f0e3a8c-f166-11e7-98b4-fc0e8f6ace3f.png)
 
 3. Sequence start services
+
 3.1 Discovery Service: Eureka server
+
 3.2 Config Server: setup external configuration
+
 3.4 Auth: Using SSO to validate the authentication of the logged in user
+
 3.5 Gateway: API gateway that proxies all the micro-services
 
