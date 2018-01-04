@@ -24,7 +24,7 @@ Follow this ticket https://github.com/CACSPC/operr-v3-core/issues/397 to setup p
 ## 3. Application configuration
 By default, operr-v3-* uses the “dev” profile, so you don’t have to configure anything.
 
-If you want to change the config, please go the section titled ["How to change the config?"](#how-to-change-the-config).
+If you want to change the config, please go the section titled ["How to change the config?"](https://github.com/minhhoptech/restful-doc/wiki/How-to-setup-local-development-env-about-operr3#5-how-to-change-the-config).
 
 
 ## 4. Sequence to start application
