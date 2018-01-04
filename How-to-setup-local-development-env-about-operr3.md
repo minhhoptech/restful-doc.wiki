@@ -69,6 +69,11 @@ operr-v3-config thuangiang$ mvn spring-boot:run
 2018-01-04 15:54:39.421  INFO 74105 --- [           main] com.homecare.OperrConfigApplication      : Started OperrConfigApplication in 6.796 seconds (JVM running for 10.274)
 2018-01-04 15:54:39.437  INFO 74105 --- [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_OPERR-V3-CONFIG/192.168.1.55:operr-v3-config:8888 - registration status: 204
 ```
+
+![](https://user-images.githubusercontent.com/1841367/34556165-d72a9f1c-f167-11e7-8ea5-f7d37bd11b7a.png)
+
+![](https://user-images.githubusercontent.com/1841367/34556261-402a8bee-f168-11e7-9c52-1b33ac0686a1.png)
+
 ### 3.4 Auth: Using SSO to validate the authentication of the logged in user
 
 ### 3.5 Gateway: API gateway that proxies all the micro-services
