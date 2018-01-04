@@ -159,7 +159,8 @@ operr-v3-base thuangiang$ mvn spring-boot:run
 ```
 
 ### 5. How to change the config?
-- Step 1: Clone https://github.com/CACSPC/operr-v3-configure.git
+- Step 1: Clone https://github.com/CACSPC/operr-v3-configure.git, you can find all available config for operr-v3-*
+
 - Step 2: Open ```application.yml``` in operr-v3-config, update spring.cloud.config.server.git.uri point to ```operr-v3-configure```
 
 ```
@@ -174,3 +175,4 @@ spring:
                 git:
                     uri: /Volumes/Working/CNMH/2017/operr/operr-v3-workspace/operr-v3-configure
 ```
+
