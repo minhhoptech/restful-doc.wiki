@@ -128,6 +128,8 @@ operr-v3-gateway thuangiang$ mvn spring-boot:run
 ```
 
 **Test the application**
+Gateway will start with port 8080, access http://localhost:8080/swagger-ui.html to check the result.
+
 ![](https://user-images.githubusercontent.com/1841367/34556737-2f90de94-f16a-11e7-85f7-73b95911678c.png)
 
 ### (Optional) 3.6 Start base service (operr-v3-base)
