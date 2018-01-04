@@ -1,4 +1,4 @@
-!!For new developer: Understanding the project structure, you should review the ticket first https://github.com/CACSPC/operr-v3-core/issues/281
+!!For new developer: Understanding the project structure, you should review the ticket https://github.com/CACSPC/operr-v3-core/issues/281
 
 How to start the project locally:
 ## 1. Checkout code: 
