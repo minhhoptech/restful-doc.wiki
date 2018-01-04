@@ -42,6 +42,9 @@ Follow this ticket https://github.com/CACSPC/operr-v3-core/issues/397 to setup p
 2018-01-04 15:51:39.855  INFO 73493 --- [           main] com.operr.OperrDiscoveryApplication      : Started OperrDiscoveryApplication in 6.374 seconds (JVM running for 10.021)
 ```
 
+Access http://localhost:8761/ to make sure application started
+![](https://user-images.githubusercontent.com/1841367/34556054-6d062836-f167-11e7-9bab-2c3465b7da5d.png)
+
 ### 3.2 Config Server: setup external configuration
 
 ### 3.4 Auth: Using SSO to validate the authentication of the logged in user
