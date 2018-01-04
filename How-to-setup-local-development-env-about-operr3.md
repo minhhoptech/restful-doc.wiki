@@ -21,9 +21,15 @@ service: base,core,driver,message,customer, ...
 Follow this ticket https://github.com/CACSPC/operr-v3-core/issues/397 to setup projects with IntelliJ IDEA
 ![](https://user-images.githubusercontent.com/1841367/34555845-7c494b12-f166-11e7-908e-607d6091d132.png)
 
-## 3. Sequence to start application
+## 3. Application configuration
+By default, JHipster uses the “development” profile, so you don’t have to configure anything.
 
-### 3.1 Discovery Service: Eureka server
+If you want more information on the available profiles, please go the section titled “Profiles”.
+
+
+## 4. Sequence to start application
+
+### 4.1 Discovery Service: Eureka server
 ```linux
 :operr-v3-discovery thuangiang$ mvn spring-boot:run
 15:51:33.231 [main] INFO com.operr.OperrDiscoveryApplication - Start discovery application ...
@@ -45,7 +51,7 @@ Follow this ticket https://github.com/CACSPC/operr-v3-core/issues/397 to setup p
 Access http://localhost:8761/ to make sure application started
 ![](https://user-images.githubusercontent.com/1841367/34556054-6d062836-f167-11e7-9bab-2c3465b7da5d.png)
 
-### 3.2 Config Server: setup external configuration
+### 4.2 Config Server: setup external configuration
 ```
 operr-v3-config thuangiang$ mvn spring-boot:run
 
@@ -78,7 +84,7 @@ operr-v3-config thuangiang$ mvn spring-boot:run
 - Visit config server: http://localhost:8888/operr-v3-message/dev/
 ![](https://user-images.githubusercontent.com/1841367/34556261-402a8bee-f168-11e7-9c52-1b33ac0686a1.png)
 
-### 3.4 Auth: Using SSO to validate the authentication of the logged in user
+### 4.4 Auth: Using SSO to validate the authentication of the logged in user
 
 ```
 operr-v3-auth thuangiang$ mvn spring-boot:run
@@ -99,7 +105,7 @@ operr-v3-auth thuangiang$ mvn spring-boot:run
 2018-01-04 16:09:54.353  INFO 77125 --- [           main] com.operr.OperrAuthApplication           : Started OperrAuthApplication in 9.807 seconds (JVM running for 13.196)
 
 ```
-### 3.5 Gateway: API gateway that proxies all the micro-services
+### 4.5 Gateway: API gateway that proxies all the micro-services
 ```
 operr-v3-gateway thuangiang$ mvn spring-boot:run
 [INFO] Scanning for projects...
@@ -133,7 +139,7 @@ Gateway will start with port 8080, access http://localhost:8080/swagger-ui.html 
 
 ![](https://user-images.githubusercontent.com/1841367/34556737-2f90de94-f16a-11e7-85f7-73b95911678c.png)
 
-### (Optional) 3.6 Start base service (operr-v3-base)
+### (Optional) 4.6 Start base service (operr-v3-base)
 ```
 operr-v3-base thuangiang$ mvn spring-boot:run
 [INFO] Scanning for projects...
