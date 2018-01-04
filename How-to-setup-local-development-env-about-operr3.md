@@ -46,7 +46,29 @@ Access http://localhost:8761/ to make sure application started
 ![](https://user-images.githubusercontent.com/1841367/34556054-6d062836-f167-11e7-9bab-2c3465b7da5d.png)
 
 ### 3.2 Config Server: setup external configuration
+```
+operr-v3-config thuangiang$ mvn spring-boot:run
 
+2018-01-04 15:54:33.756 DEBUG 74105 --- [kground-preinit] org.jboss.logging                        : Logging Provider: org.jboss.logging.Slf4jLoggerProvider found via system property
+
+   ____                         ____   ___                              __ _
+  / __ \                       |___ \ / _ \                            / _(_)
+ | |  | |_ __   ___ _ __ _ __    __) | | | |  ______    ___ ___  _ __ | |_ _  __ _
+ | |  | | '_ \ / _ \ '__| '__|  |__ <| | | | |______|  / __/ _ \| '_ \|  _| |/ _` |
+ | |__| | |_) |  __/ |  | |     ___) | |_| |          | (_| (_) | | | | | | | (_| |
+  \____/| .__/ \___|_|  |_|    |____(_)___/            \___\___/|_| |_|_| |_|\__, |
+        | |                                                                   __/ |
+        |_|                                                                  |___/
+
+2018-01-04 15:54:34.399  INFO 74105 --- [           main] com.homecare.OperrConfigApplication      : The following profiles are active: dev
+2018-01-04 15:54:39.234  INFO 74105 --- [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2018-01-04 15:54:39.237  INFO 74105 --- [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2018-01-04 15:54:39.239  INFO 74105 --- [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1515056079239 with initial instances count: 0
+2018-01-04 15:54:39.246  INFO 74105 --- [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1515056079245, current=UP, previous=STARTING]
+2018-01-04 15:54:39.248  INFO 74105 --- [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_OPERR-V3-CONFIG/192.168.1.55:operr-v3-config:8888: registering service...
+2018-01-04 15:54:39.421  INFO 74105 --- [           main] com.homecare.OperrConfigApplication      : Started OperrConfigApplication in 6.796 seconds (JVM running for 10.274)
+2018-01-04 15:54:39.437  INFO 74105 --- [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_OPERR-V3-CONFIG/192.168.1.55:operr-v3-config:8888 - registration status: 204
+```
 ### 3.4 Auth: Using SSO to validate the authentication of the logged in user
 
 ### 3.5 Gateway: API gateway that proxies all the micro-services
