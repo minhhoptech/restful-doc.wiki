@@ -10,7 +10,9 @@ The following repos required to run application locally.
 - `git clone https://github.com/CACSPC/operr-v3-gateway.git`
 
 Optional: checkout other services
+
 `git clone https://github.com/CACSPC/operr-v3-<service>.git`
+
 service: base,core,driver,message,customer, ...
 
 2. Configuring IntelliJ IDEA:
